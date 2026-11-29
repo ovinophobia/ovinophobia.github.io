@@ -15,6 +15,7 @@ hide:
     <p class="home-profile-note">学习 · 语言 · 生活</p>
     <nav class="home-social" aria-label="个人链接">
       <a href="https://github.com/ovinophobia" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.cc98.org/user/id/733113" target="_blank" rel="noopener noreferrer">CC98</a>
       <a href="about/">关于我</a>
     </nav>
   </aside>
@@ -22,7 +23,7 @@ hide:
   <div class="home-main">
     <section class="home-intro" aria-label="欢迎来到 ovino">
       <p class="home-eyebrow">WELCOME TO MY CORNER</p>
-      <p class="home-lead">A small corner,<br>for everything along the way.</p>
+      <p class="home-lead">「さよなら」は、<br>また会うためのおまじない</p>
       <p class="home-description">你好，我是 <strong>ovinophobia</strong>。在这里记录课程经验、学习中的收获，和生活里值得留下的片刻。</p>
       <p class="home-description">正在学习英语和日语，也尝试用不同的语言表达自己。欢迎来看看我的笔记，或是一起聊聊有趣的事情。</p>
     </section>

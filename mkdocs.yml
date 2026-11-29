@@ -48,12 +48,20 @@ nav:
       - 今日大学习: journey/study/index.md
       - 随记: journey/notes/index.md
       - 足迹: journey/footprints/index.md
-  - 歌词:
-      - 歌词列表: lyrics/index.md
-      - God Knows: lyrics/god-knows.md
-      - キミがいれば: lyrics/kimi-ga-ireba.md
-      - 時の流れに身をまかせ: lyrics/toki-no-nagare-ni-mi-wo-makase.md
-      - Stay With Me: lyrics/stay-with-me.md
+  - 艺术:
+      - art/index.md
+      - 摄影:
+          - art/photography/index.md
+          - 摄影记录（一）: art/photography/photo-01.md
+          - 摄影记录（二）: art/photography/photo-02.md
+          - 摄影记录（三）: art/photography/photo-03.md
+          - 摄影记录（四）: art/photography/photo-04.md
+      - 歌词:
+          - lyrics/index.md
+          - God Knows: lyrics/god-knows.md
+          - キミがいれば: lyrics/kimi-ga-ireba.md
+          - 時の流れに身をまかせ: lyrics/toki-no-nagare-ni-mi-wo-makase.md
+          - Stay With Me: lyrics/stay-with-me.md
   - 友链: friends/index.md
   - 关于: about/index.md
 

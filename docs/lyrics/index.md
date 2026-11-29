@@ -1,10 +1,9 @@
 ---
 hide:
-  - navigation
   - toc
 ---
 
-<p class="section-overline">LYRICS / A LITTLE MUSIC</p>
+<p class="section-overline">ARTS / LYRICS</p>
 
 # 歌词
 
@@ -31,3 +30,6 @@ hide:
     松原みき
 
 </div>
+
+[返回艺术首页](../art/index.md)
+{ .article-backlink }

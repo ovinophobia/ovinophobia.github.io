@@ -44,10 +44,10 @@ hide:
           <strong>一路走来</strong>
           <span class="home-portal-description">今日大学习、随记<br>和走过的足迹</span>
         </a>
-        <a class="home-portal" href="lyrics/">
-          <span class="home-portal-en">LYRICS</span>
-          <strong>歌词</strong>
-          <span class="home-portal-description">喜欢的外语歌曲<br>与日语假名注音</span>
+        <a class="home-portal" href="art/">
+          <span class="home-portal-en">ARTS</span>
+          <strong>艺术</strong>
+          <span class="home-portal-description">光影里的瞬间<br>与喜欢的旋律</span>
         </a>
         <a class="home-portal" href="friends/">
           <span class="home-portal-en">FRIENDS</span>

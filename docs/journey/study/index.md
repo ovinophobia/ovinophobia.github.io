@@ -1,3 +1,10 @@
+---
+hide:
+  - toc
+---
+
+<p class="section-overline">ALONG THE WAY / LEARNING</p>
+
 # 今日大学习
 
 学习英语和日语ing。每天尝试使用外语写一句或者一段话。
@@ -6,7 +13,13 @@ Trying to write something everyday, in a foreign language.
 
 ## 2026
 
-- [2026.11](2026-11.md) 
+<div class="section-card-grid section-card-grid--single" markdown="1">
+
+- [2026.11](2026-11.md)
+
+    英语与日语的日常练习，记录十一月的生活与想法。
+
+</div>
 
 <!-- 新增文章后，可在这里添加链接，例如：
 - [今天的学习收获](first-note.md) — 一句话介绍。

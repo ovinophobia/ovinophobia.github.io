@@ -1,3 +1,11 @@
+---
+hide:
+  - navigation
+  - toc
+---
+
+<p class="section-overline">COURSES & NOTES</p>
+
 # 课程经验&资料
 
 这里是本科学习期间一些课程的个人总结和经验分享。
@@ -14,6 +22,18 @@
 
 ## 课程分类
 
-- [专业课程](major/index.md) 
-- [通识课程](general/index.md) 
-- [其他](other/index.md) 
+<div class="section-card-grid section-card-grid--categories section-card-grid--compact" markdown="1">
+
+- [专业课程](major/index.md)
+
+    生物医学、电子技术与程序设计。整理课堂学习、实验项目和复习中的经验。
+
+- [通识课程](general/index.md)
+
+    记录通识课程中的学习体会、小组任务和考核经验。
+
+- [其他](other/index.md)
+
+    从外语学习到暑期交流，收集课堂内外的经历与建议。
+
+</div>

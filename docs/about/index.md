@@ -1,3 +1,8 @@
+---
+hide:
+  - navigation
+---
+
 # 关于/About
 
 你好，我是 ovinophobia。欢迎来到我的个人网站！

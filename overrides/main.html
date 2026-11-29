@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block header %}
+<header class="md-header ovino-header" data-md-component="header">
+  <div class="md-header__inner md-grid ovino-header__inner">
+    <a class="ovino-brand" href="{{ nav.homepage.url | url }}" aria-label="{{ config.site_name }} 首页">
+      <span class="ovino-brand__icon">{% include "partials/logo.html" %}</span>
+      <span>{{ config.site_name }}</span>
+    </a>
+    {% if page and "navigation" not in page.meta.hide | default([], true) %}
+    <label class="md-header__button md-icon ovino-drawer-toggle" for="__drawer" aria-label="打开栏目导航">
+      {% include ".icons/material/menu.svg" %}
+    </label>
+    {% endif %}
+    <nav class="ovino-topnav" aria-label="网站主导航">
+      {% for item in nav %}
+        {% set target = item.url if item.is_page else item.children[0].url %}
+        {% set section = target.split('/')[0] %}
+        {% set active = item.active or (page and section and page.url.split('/')[0] == section) %}
+        <a href="{{ target | url }}"{% if active %} class="is-active" aria-current="true"{% endif %}>{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+{% endblock %}
+
+{% block tabs %}{% endblock %}

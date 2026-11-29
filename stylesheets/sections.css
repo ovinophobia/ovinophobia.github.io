@@ -1,0 +1,217 @@
+/* 栏目页：Markdown 列表仍是内容来源，统一排成文章卡片。 */
+.md-typeset:has(.section-card-grid, .section-empty) > h1 {
+  margin: 0.4rem 0 1.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--md-default-fg-color--lightest);
+  font-size: clamp(1.7rem, 3.2vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.4;
+}
+
+.md-typeset:has(.section-card-grid, .section-empty) > h2 {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+  font-weight: 400;
+}
+
+.md-typeset .section-overline {
+  margin: 0 0 0.5rem;
+  color: var(--md-accent-fg-color);
+  font-size: 14px;
+  letter-spacing: 0.14em;
+}
+
+.md-typeset .section-card-grid {
+  margin: 1.2rem 0 2rem;
+}
+
+.md-typeset .section-card-grid > ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.md-typeset .section-card-grid > ul > li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  padding: 0 0 1.1rem;
+  overflow: hidden;
+  isolation: isolate;
+  border: 1px solid rgba(213, 178, 124, 0.18);
+  border-radius: 5px;
+  background: #272a24;
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+/* 不强求每篇文章提供封面，以简洁的线条纹理作为统一页签。 */
+.section-card-grid > ul > li::before {
+  content: "";
+  display: block;
+  height: 76px;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(213, 178, 124, 0.14);
+  background:
+    repeating-linear-gradient(135deg, transparent 0 24px, rgba(229, 214, 182, 0.055) 24px 25px),
+    linear-gradient(120deg, #414536, #30372d 70%, #3d392b);
+}
+
+.section-card-grid > ul > li:nth-child(3n + 2)::before {
+  background:
+    repeating-linear-gradient(45deg, transparent 0 24px, rgba(229, 214, 182, 0.055) 24px 25px),
+    linear-gradient(120deg, #4c4031, #373b2e);
+}
+
+.md-typeset .section-card-grid > ul > li > p {
+  margin: 0 1.1rem 0.65rem;
+}
+
+.md-typeset .section-card-grid > ul > li > p:first-child {
+  line-height: 1.5;
+}
+
+.md-typeset .section-card-grid > ul > li > p:first-child > a {
+  color: #ece5d7;
+  font-family: var(--ovino-serif);
+  font-size: 22px;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+/* 标题链接覆盖整张卡片，鼠标与键盘都可以访问。 */
+.section-card-grid > ul > li > p:first-child > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.md-typeset .section-card-grid > ul > li > p:nth-child(2) {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  overflow: hidden;
+  color: #bdbbad;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.md-typeset .section-card-grid > ul > li > p:last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset .section-card-grid > ul > li:is(:hover, :focus-within) {
+  transform: translateY(-3px);
+  border-color: rgba(213, 178, 124, 0.65);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.14);
+}
+
+.section-card-grid > ul > li:focus-within {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+
+.section-card-grid--categories > ul > li::before {
+  height: 100px;
+}
+
+.section-card-grid--lyrics > ul > li::before {
+  height: 90px;
+  background:
+    repeating-radial-gradient(circle at 85% 130%, transparent 0 12px, rgba(229, 214, 182, 0.1) 12px 13px),
+    linear-gradient(120deg, #464031, #30372d);
+}
+
+.section-card-grid--friends > ul > li::before {
+  height: 58px;
+}
+
+/* 课程栏目使用紧凑卡片，减少纹理页签和文字上下留白。 */
+.md-typeset .section-card-grid--compact > ul {
+  gap: 0.8rem 1rem;
+}
+
+.md-typeset .section-card-grid--compact > ul > li {
+  padding-bottom: 0.65rem;
+}
+
+.md-typeset .section-card-grid--compact > ul > li::before {
+  height: 28px;
+  margin-bottom: 0.6rem;
+}
+
+.md-typeset .section-card-grid--compact > ul > li > p {
+  margin-bottom: 0.4rem;
+}
+
+.md-typeset .section-card-grid--compact > ul > li > p:first-child {
+  line-height: 1.4;
+}
+
+.md-typeset .section-card-grid--compact > ul > li > p:nth-child(2) {
+  -webkit-line-clamp: 2;
+}
+
+.md-typeset .section-card-grid--compact > ul > li > p:last-child {
+  margin-bottom: 0;
+}
+
+.md-typeset .section-card-grid--single > ul {
+  max-width: 600px;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.md-typeset .section-empty {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 240px;
+  margin: 1.5rem 0 3rem;
+  padding: 2rem;
+  border: 1px dashed rgba(213, 178, 124, 0.35);
+  border-radius: 5px;
+  background: linear-gradient(120deg, rgba(92, 82, 58, 0.14), rgba(57, 68, 49, 0.1));
+}
+
+.md-typeset .section-empty p {
+  margin: 0.35rem 0;
+  color: var(--md-default-fg-color--light);
+}
+
+.section-empty strong {
+  color: var(--md-accent-fg-color);
+  font-family: var(--ovino-serif);
+  font-size: 23px;
+  font-weight: 400;
+}
+
+@media screen and (min-width: 1600px) {
+  .md-typeset .section-card-grid:not(.section-card-grid--single):not(.section-card-grid--friends) > ul {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .md-typeset .section-card-grid > ul {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .md-typeset .section-empty {
+    padding: 1.3rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .md-typeset .section-card-grid > ul > li,
+  .md-typeset .section-card-grid > ul > li:is(:hover, :focus-within) {
+    transition: none;
+    transform: none;
+  }
+}

@@ -8,7 +8,7 @@ hide:
 <div class="ovino-home">
   <aside class="home-profile" aria-label="个人介绍">
     <div class="home-portrait">
-      <img src="imgs/icon.JPG" alt="ovinophobia 的头像" width="420" height="420" decoding="async">
+      <img src="imgs/icons/icon.JPG" alt="ovinophobia 的头像" width="420" height="420" decoding="async">
     </div>
     <h1>ovino</h1>
     <p class="home-handle">ovinophobia</p>

@@ -25,8 +25,8 @@
 | 足迹 | `docs/journey/footprints/index.md` |
 | 艺术首页 | `docs/art/index.md` |
 | 摄影栏目 | `docs/art/photography/index.md` |
-| 歌词列表 | `docs/lyrics/index.md` |
-| God Knows 歌词与假名注音 | `docs/lyrics/god-knows.md` |
+| 歌词列表 | `docs/art/lyrics/index.md` |
+| God Knows 歌词与假名注音 | `docs/art/lyrics/god-knows.md` |
 | 友情链接 | `docs/friends/index.md` |
 | 自我介绍 | `docs/about/index.md` |
 | 字号、颜色和页面布局 | `docs/stylesheets/extra.css` |

@@ -102,6 +102,19 @@
   margin-bottom: 0.75rem;
 }
 
+/* 桌面端有左侧导航时，缩小外侧留白，让正文使用剩余宽度。 */
+@media screen and (min-width: 76.25em) {
+  .md-main__inner:has(> .md-sidebar--primary:not([hidden])) {
+    max-width: none;
+    margin-inline: 0;
+    padding-inline: 0.4rem;
+  }
+
+  .md-main__inner:has(> .md-sidebar--primary:not([hidden])) .md-sidebar--primary .md-nav--primary {
+    padding-inline-start: 0;
+  }
+}
+
 @media screen and (max-width: 76.234375em) {
   .md-header__inner.ovino-header__inner {
     padding-inline: 1rem;

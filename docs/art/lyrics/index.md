@@ -31,5 +31,5 @@ hide:
 
 </div>
 
-[返回艺术首页](../art/index.md)
+[返回艺术首页](../index.md)
 { .article-backlink }

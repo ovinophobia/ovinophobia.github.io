@@ -52,16 +52,16 @@ nav:
       - art/index.md
       - 摄影:
           - art/photography/index.md
-          - 摄影记录（一）: art/photography/photo-01.md
-          - 摄影记录（二）: art/photography/photo-02.md
-          - 摄影记录（三）: art/photography/photo-03.md
-          - 摄影记录（四）: art/photography/photo-04.md
+          - 成都: art/photography/photo-01.md
+          - 京都（一）: art/photography/photo-02.md
+          - 北海道: art/photography/photo-03.md
+          - 京都（二）: art/photography/photo-04.md
       - 歌词:
-          - lyrics/index.md
-          - God Knows: lyrics/god-knows.md
-          - キミがいれば: lyrics/kimi-ga-ireba.md
-          - 時の流れに身をまかせ: lyrics/toki-no-nagare-ni-mi-wo-makase.md
-          - Stay With Me: lyrics/stay-with-me.md
+          - art/lyrics/index.md
+          - God Knows: art/lyrics/god-knows.md
+          - キミがいれば: art/lyrics/kimi-ga-ireba.md
+          - 時の流れに身をまかせ: art/lyrics/toki-no-nagare-ni-mi-wo-makase.md
+          - Stay With Me: art/lyrics/stay-with-me.md
   - 友链: friends/index.md
   - 关于: about/index.md
 
@@ -79,6 +79,7 @@ markdown_extensions:
 extra_css:
   - stylesheets/extra.css
   - stylesheets/lyrics.css
+  - stylesheets/photography.css
   - stylesheets/home.css
   - stylesheets/sections.css
   - stylesheets/navigation.css

@@ -1,0 +1,20 @@
+/* 摄影文章按原始比例显示照片，并在正文中水平居中。 */
+.md-typeset .photography-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 85svh;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+.md-typeset p:has(> .photography-image) {
+  margin-block: 2rem;
+}
+
+@media screen and (max-width: 640px) {
+  .md-typeset p:has(> .photography-image) {
+    margin-block: 1.3rem;
+  }
+}

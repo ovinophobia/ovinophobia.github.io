@@ -1,0 +1,19 @@
+/* 评论区沿用站点深色背景，和正文、页脚之间保留阅读空间。 */
+.md-typeset .article-comments {
+  margin: 2rem 0 4rem;
+}
+
+.md-typeset .article-comments > h2 {
+  margin-top: 0;
+}
+
+.md-typeset .article-comments__hint {
+  margin: 0.5rem 0 1.25rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8rem;
+}
+
+.article-comments .giscus,
+.article-comments .giscus-frame {
+  width: 100%;
+}

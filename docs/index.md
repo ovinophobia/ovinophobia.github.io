@@ -42,12 +42,12 @@ hide:
         <a class="home-portal" href="journey/">
           <span class="home-portal-en">ALONG THE WAY</span>
           <strong>一路走来</strong>
-          <span class="home-portal-description">今日大学习、随记<br>和走过的足迹</span>
+          <span class="home-portal-description">今日大学习、文字<br>足迹与搬运</span>
         </a>
-        <a class="home-portal" href="art/">
-          <span class="home-portal-en">ARTS</span>
-          <strong>艺术</strong>
-          <span class="home-portal-description">摄影<br>与喜欢的歌</span>
+        <a class="home-portal" href="collection/">
+          <span class="home-portal-en">COLLECTION</span>
+          <strong>收藏</strong>
+          <span class="home-portal-description">摄影、歌词<br>文女士与 Y&amp;M</span>
         </a>
         <a class="home-portal" href="friends/">
           <span class="home-portal-en">FRIENDS</span>

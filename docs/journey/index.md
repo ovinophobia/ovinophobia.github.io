@@ -18,12 +18,16 @@ hide:
 
     Trying to record life in a foreign language
 
-- [随记](notes/index.md)
+- [文字](notes/index.md)
 
     有时候真希望以前多读点书，方便现在能写出点深刻的文字来
 
 - [足迹](footprints/index.md)
 
     行走在路上
+
+- [搬运](reposts/index.md)
+
+    收集想分享的文章、片段与资料。
 
 </div>

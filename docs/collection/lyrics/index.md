@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-<p class="section-overline">ARTS / LYRICS</p>
+<p class="section-overline">COLLECTION / LYRICS</p>
 
 # 歌词
 
@@ -31,5 +31,5 @@ hide:
 
 </div>
 
-[返回艺术首页](../index.md)
+[返回收藏首页](../index.md)
 { .article-backlink }

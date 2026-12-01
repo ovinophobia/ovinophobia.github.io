@@ -1,4 +1,5 @@
 ---
+comment_path: /art/lyrics/kimi-ga-ireba/
 title: キミがいれば
 hide:
   - toc

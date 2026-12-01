@@ -3,7 +3,7 @@ hide:
   - toc
 ---
 
-<p class="section-overline">ARTS / PHOTOGRAPHY</p>
+<p class="section-overline">COLLECTION / PHOTOGRAPHY</p>
 
 # 摄影
 
@@ -33,5 +33,5 @@ hide:
 
 </div>
 
-[返回艺术首页](../index.md)
+[返回收藏首页](../index.md)
 { .article-backlink }

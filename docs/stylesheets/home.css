@@ -13,10 +13,6 @@
   padding: 0 2rem;
 }
 
-body:has(.ovino-home) .md-footer {
-  display: none;
-}
-
 .ovino-home {
   display: grid;
   grid-template-columns: 230px minmax(0, 1fr);

@@ -1,0 +1,29 @@
+{# 栏目入口不默认显示评论；各栏目下的文章自动开启，可用 comments: false 关闭。 #}
+{% set source = page.file.src_uri %}
+{% set article = source.split('/')[0] in ['course', 'journey', 'art'] and not source.endswith('/index.md') %}
+{% if page.meta.comments | default(article) %}
+{% set giscus = config.extra.giscus %}
+<section class="article-comments" aria-labelledby="__comments">
+  <h2 id="__comments">{{ '留言' if source == 'guestbook/index.md' else '评论' }}</h2>
+  <p class="article-comments__hint">
+    使用 GitHub 登录后即可留言。如果评论区未能加载，也可以<a href="https://github.com/{{ giscus.repo }}/discussions" target="_blank" rel="noopener noreferrer">前往讨论区</a>交流。
+  </p>
+  <div class="giscus"></div>
+  <script src="https://giscus.app/client.js"
+          data-repo="{{ giscus.repo }}"
+          data-repo-id="{{ giscus.repo_id }}"
+          data-category="{{ giscus.category }}"
+          data-category-id="{{ giscus.category_id }}"
+          data-mapping="pathname"
+          data-strict="1"
+          data-reactions-enabled="1"
+          data-emit-metadata="0"
+          data-input-position="top"
+          data-theme="transparent_dark"
+          data-lang="zh-CN"
+          data-loading="lazy"
+          crossorigin="anonymous"
+          async>
+  </script>
+</section>
+{% endif %}

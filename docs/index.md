@@ -10,7 +10,7 @@ hide:
     <div class="home-portrait">
       <img src="imgs/icons/icon.JPG" alt="ovinophobia 的头像" width="420" height="420" decoding="async">
     </div>
-    <h1>ovino</h1>
+    <h1>srx</h1>
     <p class="home-handle">ovinophobia</p>
     <p class="home-profile-note">学习 · 语言 · 生活</p>
     <nav class="home-social" aria-label="个人链接">
@@ -21,7 +21,7 @@ hide:
   </aside>
 
   <div class="home-main">
-    <section class="home-intro" aria-label="欢迎来到 ovino">
+    <section class="home-intro" aria-label="欢迎来到 srx">
       <p class="home-eyebrow">WELCOME TO MY CORNER</p>
       <p class="home-lead">「さよなら」は、<br>また会うためのおまじない</p>
       <p class="home-description">你好，我是 <strong>ovinophobia</strong>。在这里记录课程经验、学习中的收获，和生活里值得留下的片刻。</p>

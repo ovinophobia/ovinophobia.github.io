@@ -1,4 +1,4 @@
-# ovino 个人网站使用说明
+# srx 个人网站使用说明
 
 这是一个使用 MkDocs 和 Material 主题制作的中文个人网站。
 
@@ -18,7 +18,7 @@
 | 想修改的内容 | 对应文件 |
 | --- | --- |
 | 网站名称、导航和主题 | `mkdocs.yml` |
-| 主页中央的大字 | `docs/index.md` 中的“我的网站名称” |
+| 主页名称、介绍和栏目入口 | `docs/index.md` |
 | 课程简介和文章列表 | `docs/course/index.md` |
 | 今日大学习 | `docs/journey/study/index.md` |
 | 随记 | `docs/journey/notes/index.md` |
@@ -31,7 +31,23 @@
 | 自我介绍 | `docs/about/index.md` |
 | 字号、颜色和页面布局 | `docs/stylesheets/extra.css` |
 
-网站名称现在是 `ovino`；主页中央显示的是按要求保留的“我的网站名称”，两者可以分别修改。
+网站名称和主页显示名称现在都是 `srx`，可以分别在 `mkdocs.yml` 和 `docs/index.md` 中修改。页脚显示 `Copyright © 2026 ovinophobia` 和 Material for MkDocs 的主题署名。
+
+## 评论与留言板
+
+文章末尾已接入 Giscus 评论，顶部“留言板”用于集中交流。评论保存在 GitHub 仓库的 Discussions 中，访客登录 GitHub 并授权后即可留言；需要管理评论时打开仓库的 Discussions 页面。
+
+课程、一路走来和艺术下的具体文章默认显示评论，栏目列表默认不显示。新建文章无需复制评论代码。若要关闭某一页的评论，在文件开头填写：
+
+```yaml
+---
+comments: false
+---
+```
+
+如果文件开头已经有 `---` 包围的设置，请把 `comments: false` 加到原有设置中。要给其他页面开启评论则使用 `comments: true`。
+
+统一配置位于 `mkdocs.yml` 的 `extra.giscus`，展示模板位于 `overrides/partials/comments.html`。评论按网页路径区分，重命名或移动已发布文章前请注意保留原评论的关联。
 
 ## 填写课程模板
 

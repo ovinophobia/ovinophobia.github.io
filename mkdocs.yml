@@ -1,6 +1,7 @@
-site_name: ovino
+site_name: srx
 site_url: https://ovinophobia.github.io/
 site_description: 我的个人网站，记录课程、学习与生活。
+copyright: Copyright © 2026 ovinophobia
 
 theme:
   name: material
@@ -45,7 +46,10 @@ nav:
           - 生仪学院暑期NUS交流: course/other/nus-summer-exchange.md
   - 一路走来:
       - journey/index.md
-      - 今日大学习: journey/study/index.md
+      - 今日大学习:
+          - journey/study/index.md
+          - 2026.12: journey/study/2026-12.md
+          - 2026.11: journey/study/2026-11.md
       - 随记: journey/notes/index.md
       - 足迹: journey/footprints/index.md
   - 艺术:
@@ -63,6 +67,7 @@ nav:
           - 時の流れに身をまかせ: art/lyrics/toki-no-nagare-ni-mi-wo-makase.md
           - Stay With Me: art/lyrics/stay-with-me.md
   - 友链: friends/index.md
+  - 留言板: guestbook/index.md
   - 关于: about/index.md
 
 plugins: []
@@ -78,6 +83,7 @@ markdown_extensions:
 
 extra_css:
   - stylesheets/extra.css
+  - stylesheets/comments.css
   - stylesheets/lyrics.css
   - stylesheets/photography.css
   - stylesheets/home.css
@@ -85,4 +91,9 @@ extra_css:
   - stylesheets/navigation.css
 
 extra:
-  generator: false
+  generator: true
+  giscus:
+    repo: ovinophobia/ovinophobia.github.io
+    repo_id: R_kgDOV3lcxQ
+    category: Announcements
+    category_id: DIC_kwDOV3lcxc4DMZFo

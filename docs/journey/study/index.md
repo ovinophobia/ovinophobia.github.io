@@ -13,7 +13,11 @@ Trying to write something everyday, in a foreign language.
 
 ## 2026
 
-<div class="section-card-grid section-card-grid--single" markdown="1">
+<div class="section-card-grid section-card-grid--compact" markdown="1">
+
+- [2026.12](2026-12.md)
+
+    英语与日语的日常练习，记录十二月的生活与想法。
 
 - [2026.11](2026-11.md)
 

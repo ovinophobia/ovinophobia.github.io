@@ -22,3 +22,10 @@
 # 卡片文字约定
 
 - 栏目卡片只保留标题和简介，不单独添加底部的“浏览”“阅读”或类别提示行。歌词卡片将作品名或歌手名放在标题下方作为副标题，不使用统一的假名注音介绍。
+
+# 评论约定
+
+- 评论由 `overrides/partials/comments.html` 统一接入 Giscus，配置集中在 `mkdocs.yml` 的 `extra.giscus`，不在文章正文重复粘贴脚本。
+- `course/`、`journey/`、`art/` 下除 `index.md` 外的文章默认开启评论；栏目入口默认关闭。可在 front matter 中用 `comments: true` 开启或 `comments: false` 关闭。
+- 留言板为 `docs/guestbook/index.md`，作为一级入口隐藏左侧导航，单独开启评论。
+- 评论按页面路径关联 GitHub Discussions。修改已发布文章的路径时，须考虑原评论的关联，避免丢失评论入口。

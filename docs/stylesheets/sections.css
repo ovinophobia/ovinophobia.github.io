@@ -132,7 +132,7 @@
   height: 58px;
 }
 
-/* 课程栏目使用紧凑卡片，减少纹理页签和文字上下留白。 */
+/* 课程与学习记录共用紧凑卡片，桌面端保持两列，减少页签和文字留白。 */
 .md-typeset .section-card-grid--compact > ul {
   gap: 0.8rem 1rem;
 }
@@ -192,7 +192,7 @@
 }
 
 @media screen and (min-width: 1600px) {
-  .md-typeset .section-card-grid:not(.section-card-grid--single):not(.section-card-grid--friends) > ul {
+  .md-typeset .section-card-grid:not(.section-card-grid--single):not(.section-card-grid--friends):not(.section-card-grid--compact) > ul {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }

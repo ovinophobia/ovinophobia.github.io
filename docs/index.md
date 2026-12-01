@@ -22,7 +22,7 @@ hide:
 
   <div class="home-main">
     <section class="home-intro" aria-label="欢迎来到 srx">
-      <p class="home-eyebrow">WELCOME TO MY CORNER</p>
+      <p class="home-eyebrow">WELCOME TO MY NOOK</p>
       <p class="home-lead">「さよなら」は、<br>また会うためのおまじない</p>
       <p class="home-description">你好，我是 <strong>ovinophobia</strong>。在这里记录课程经验、学习中的收获，和生活里值得留下的片刻。</p>
       <p class="home-description">正在学习英语和日语，也尝试用不同的语言表达自己。欢迎来看看我的笔记，或是一起聊聊有趣的事情。</p>

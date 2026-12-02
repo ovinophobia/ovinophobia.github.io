@@ -1,6 +1,6 @@
 {# 栏目入口不默认显示评论；各栏目下的文章自动开启，可用 comments: false 关闭。 #}
 {% set source = page.file.src_uri %}
-{% set article = source.split('/')[0] in ['course', 'journey', 'art'] and not source.endswith('/index.md') %}
+{% set article = source.split('/')[0] in ['course', 'journey', 'collection'] and not source.endswith('/index.md') %}
 {% if page.meta.comments | default(article) %}
 {% set giscus = config.extra.giscus %}
 <section class="article-comments" aria-labelledby="__comments">
@@ -14,7 +14,8 @@
           data-repo-id="{{ giscus.repo_id }}"
           data-category="{{ giscus.category }}"
           data-category-id="{{ giscus.category_id }}"
-          data-mapping="pathname"
+          data-mapping="{{ 'specific' if page.meta.comment_path else 'pathname' }}"
+          {% if page.meta.comment_path %}data-term="{{ page.meta.comment_path }}"{% endif %}
           data-strict="1"
           data-reactions-enabled="1"
           data-emit-metadata="0"

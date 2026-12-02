@@ -50,27 +50,37 @@ nav:
           - journey/study/index.md
           - 2026.12: journey/study/2026-12.md
           - 2026.11: journey/study/2026-11.md
-      - 随记: journey/notes/index.md
+      - 文字: journey/notes/index.md
       - 足迹: journey/footprints/index.md
-  - 艺术:
-      - art/index.md
+      - 搬运: journey/reposts/index.md
+  - 收藏:
+      - collection/index.md
       - 摄影:
-          - art/photography/index.md
-          - 成都: art/photography/photo-01.md
-          - 京都（一）: art/photography/photo-02.md
-          - 北海道: art/photography/photo-03.md
-          - 京都（二）: art/photography/photo-04.md
+          - collection/photography/index.md
+          - 成都: collection/photography/photo-01.md
+          - 京都（一）: collection/photography/photo-02.md
+          - 北海道: collection/photography/photo-03.md
+          - 京都（二）: collection/photography/photo-04.md
       - 歌词:
-          - art/lyrics/index.md
-          - God Knows: art/lyrics/god-knows.md
-          - キミがいれば: art/lyrics/kimi-ga-ireba.md
-          - 時の流れに身をまかせ: art/lyrics/toki-no-nagare-ni-mi-wo-makase.md
-          - Stay With Me: art/lyrics/stay-with-me.md
+          - collection/lyrics/index.md
+          - God Knows: collection/lyrics/god-knows.md
+          - キミがいれば: collection/lyrics/kimi-ga-ireba.md
+          - 時の流れに身をまかせ: collection/lyrics/toki-no-nagare-ni-mi-wo-makase.md
+          - Stay With Me: collection/lyrics/stay-with-me.md
+      - 文女士: collection/ms-wen/index.md
+      - "Y&M": collection/y-and-m/index.md
+      - 藏品:
+          - collection/treasures/index.md
+          - 藏品（一）: collection/treasures/item-01.md
+          - 藏品（二）: collection/treasures/item-02.md
   - 友链: friends/index.md
   - 留言板: guestbook/index.md
   - 关于: about/index.md
 
 plugins: []
+
+hooks:
+  - hooks/legacy_urls.py
 
 markdown_extensions:
   - admonition

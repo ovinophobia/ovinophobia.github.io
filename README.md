@@ -13,6 +13,8 @@
 
 ## 修改内容
 
+新建栏目或文章前，先阅读根目录的 [网站样式规范](STYLE_GUIDE.md)。其中列出了各板块的卡片高度、列数、导航、留白、图片和评论约定；`AGENTS.md` 也已要求每次新建前先查看。普通列表、紧凑列表、空栏目分别提供 `templates/list-standard.md`、`templates/list-compact.md`、`templates/list-empty.md` 模板。
+
 用文本编辑器打开下面的文件，修改文字并保存；预览通常会自动刷新。
 
 | 想修改的内容 | 对应文件 |
@@ -21,12 +23,17 @@
 | 主页名称、介绍和栏目入口 | `docs/index.md` |
 | 课程简介和文章列表 | `docs/course/index.md` |
 | 今日大学习 | `docs/journey/study/index.md` |
-| 随记 | `docs/journey/notes/index.md` |
+| 文字 | `docs/journey/notes/index.md` |
+| 搬运 | `docs/journey/reposts/index.md` |
 | 足迹 | `docs/journey/footprints/index.md` |
-| 艺术首页 | `docs/art/index.md` |
-| 摄影栏目 | `docs/art/photography/index.md` |
-| 歌词列表 | `docs/art/lyrics/index.md` |
-| God Knows 歌词与假名注音 | `docs/art/lyrics/god-knows.md` |
+| 收藏首页 | `docs/collection/index.md` |
+| 摄影栏目 | `docs/collection/photography/index.md` |
+| 歌词列表 | `docs/collection/lyrics/index.md` |
+| God Knows 歌词与假名注音 | `docs/collection/lyrics/god-knows.md` |
+| 文女士 | `docs/collection/ms-wen/index.md` |
+| Y&M | `docs/collection/y-and-m/index.md` |
+| 藏品列表 | `docs/collection/treasures/index.md` |
+| 藏品（一）、藏品（二） | `docs/collection/treasures/item-01.md`、`docs/collection/treasures/item-02.md` |
 | 友情链接 | `docs/friends/index.md` |
 | 自我介绍 | `docs/about/index.md` |
 | 字号、颜色和页面布局 | `docs/stylesheets/extra.css` |
@@ -37,7 +44,7 @@
 
 文章末尾已接入 Giscus 评论，顶部“留言板”用于集中交流。评论保存在 GitHub 仓库的 Discussions 中，访客登录 GitHub 并授权后即可留言；需要管理评论时打开仓库的 Discussions 页面。
 
-课程、一路走来和艺术下的具体文章默认显示评论，栏目列表默认不显示。新建文章无需复制评论代码。若要关闭某一页的评论，在文件开头填写：
+课程、一路走来和收藏下的具体文章默认显示评论，栏目列表默认不显示。新建文章无需复制评论代码。若要关闭某一页的评论，在文件开头填写：
 
 ```yaml
 ---
@@ -99,7 +106,7 @@ comments: false
    - [我的第一课](lesson-01.md) — 这一课的简单介绍。
    ```
 
-6. 保存后，在浏览器点击“课程”并选择分类，即可通过列表进入新文章。如果还要把新文章放进左侧导航，需在 `mkdocs.yml` 的对应分类中增加一项；修改该配置后需要把 `mkdocs.yml` 单独提交。
+6. 保存后，在浏览器点击“课程”并选择分类，即可通过列表进入新文章。如果还要把新文章放进左侧导航，需在 `mkdocs.yml` 的对应分类中增加一项；上传脚本会把该配置与文章一起提交。
 
 Markdown 常用写法：`# 大标题`、`## 小标题`、`**加粗**`、`- 列表项目`、`[链接名称](网址)`。标题的井号和文字之间要留一个空格。
 
@@ -117,12 +124,18 @@ Markdown 常用写法：`# 大标题`、`## 小标题`、`**加粗**`、`- 列�
 
 ## 在“一路走来”中写文章
 
-导航中的“一路走来”包含“今日大学习”“随记”“足迹”三个子栏目。
+导航中的“一路走来”包含“今日大学习”“文字”“足迹”“搬运”四个子栏目。
 
-1. 根据内容打开 `docs/journey/study`（今日大学习）、`docs/journey/notes`（随记）或 `docs/journey/footprints`（足迹）。
+1. 根据内容打开 `docs/journey/study`（今日大学习）、`docs/journey/notes`（文字）、`docs/journey/footprints`（足迹）或 `docs/journey/reposts`（搬运）。
 2. 在对应文件夹中创建一篇 `.md` 文章，例如 `first-note.md`。可以复制一篇已有记录，再修改标题和正文。
 3. 打开同一文件夹里的 `index.md`，把等待第一篇内容的占位文字换成文章链接，例如 `- [我的第一篇记录](first-note.md)`。
 4. 保存后查看本地预览。提交并推送到 GitHub 后，线上网站会自动更新。
+
+## 收藏栏目与目录
+
+收藏栏目统一使用 `docs/collection/`，下设 `photography`（摄影）、`lyrics`（歌词）、`ms-wen`（文女士）、`y-and-m`（Y&M）、`treasures`（藏品）。照片放在 `docs/imgs/collection/`，现有照片的内容和画质保持原样。
+
+原艺术文章的旧网址在构建时由 `hooks/legacy_urls.py` 生成跳转；文章开头的 `comment_path` 用于关联已有评论，请保留。新文章不需要填写这个字段。
 
 ## 如果以后需要重新安装环境
 
@@ -152,7 +165,9 @@ python -m venv .venv
 4. 如果希望自己写说明，输入 `2` 并回车，再输入说明并回车。
 5. 等窗口显示“代码已与 GitHub 同步”，按任意键关闭窗口。打开仓库的 **Actions**，等最新 **Publish MkDocs to GitHub Pages** 显示绿色对勾，再访问网站。
 
-脚本会添加并提交 `docs` 中的文章、图片和样式改动，然后执行 `git push`。`mkdocs.yml` 等位于 `docs` 外的文件需要单独提交。`scripts/upload.ps1` 是启动文件依赖的实现，请一起保留。
+脚本会一起提交文章、图片、样式、`mkdocs.yml` 导航配置、`overrides` 主题模板、`hooks` 跳转文件，以及模板、项目说明和发布脚本，再执行 `git push`。本地 Python 环境、生成的网站和日志不会上传。`scripts/upload.ps1` 是启动文件依赖的实现，请一起保留。
+
+上传范围明确限定为：`docs`、`overrides`、`hooks`、`templates`、`.github/workflows`、`mkdocs.yml`、`requirements.txt`、`scripts`、`upload.cmd`、`start-preview.cmd`、`.gitignore`、`README.md`、`AGENTS.md`、`STYLE_GUIDE.md`。不在这个范围的其他本地文件不会自动加入提交。
 
 如果没有新的内容改动，脚本会跳过创建提交，继续推送已有的本地提交。出错时窗口会保留错误提示，便于查看原因。
 
@@ -161,6 +176,8 @@ python -m venv .venv
 `Everything up-to-date` 仅表示代码已经同步，不表示网站发布成功，也不会重新触发之前失败的工作流。请打开仓库 **Actions**，查看最新发布任务是否出现红叉。
 
 删除文章时，需要同时删除 `mkdocs.yml` 中对应的导航，以及其他文章里指向它的链接。脚本会在提交前运行 `mkdocs build --strict`，遇到构建错误就停止。
+
+更改文件夹名称或导航时，必须把文章、配置、主题模板及辅助文件一起上传。只执行 `git add docs` 会漏掉配置，可能导致本地预览正常而 GitHub 发布失败；日常使用更新后的 `upload.cmd` 即可一起处理。
 
 如果只是网络等临时问题，可以打开失败的工作流，点击 **Re-run all jobs** 重新运行。若是文件或配置错误，应先修复、提交并推送；新的提交会触发一次新的发布。
 

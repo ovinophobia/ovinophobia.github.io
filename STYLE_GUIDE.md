@@ -1,0 +1,176 @@
+# 网站样式规范
+
+本文件记录已经确定的板块样式。每次新建栏目、列表页或文章前先查这里，再参考对应页面。用户有新要求时，以新要求为准，并同步更新本文件。整理规范本身不改变网站的显示效果。
+
+## 1. 先判断页面层级
+
+| 页面类型 | 左侧导航 | 布局与留白 | 参考文件 |
+| --- | --- | --- | --- |
+| 主页 | 隐藏 | 独立的头像、个人介绍与栏目入口布局 | `docs/index.md` |
+| 一级栏目入口：课程、一路走来、收藏、友链、留言板、关于 | 隐藏 | 正文收窄，左右留白较多；标题和上方英文标识向右错开 | 对应栏目 `index.md` |
+| 二级分类列表：专业课程、今日大学习、摄影、藏品等 | 保留 | 桌面端减少外侧留白，给正文留足宽度 | 下方板块对照表 |
+| 具体文章 | 保留 | 沿用文章布局，不增加一级入口的大留白 | `templates/article.md` |
+
+一级入口在 front matter 中设置：
+
+```yaml
+---
+hide:
+  - navigation
+  - toc
+---
+```
+
+二级列表通常只隐藏右侧目录，不能添加 `navigation`：
+
+```yaml
+---
+hide:
+  - toc
+---
+```
+
+具体文章按需要保留右侧目录。歌词文章目前隐藏右侧目录；普通文章不强制隐藏。
+
+桌面端顶部保持站点标识在左、一级栏目在右的一行布局，无搜索框、无第二排 tabs。窄屏按现有样式换行或横向滚动，左侧导航通过菜单按钮展开。不要重新启用 Material 的搜索框或第二排导航。
+
+## 2. 各板块的卡片样式
+
+下表中的类名是卡片容器的完整 `class` 值。不能只看某个页面有几张卡片来决定样式。
+
+| 板块 / 页面 | 文件 | 容器 class 或当前状态 |
+| --- | --- | --- |
+| 课程首页 | `docs/course/index.md` | `section-card-grid section-card-grid--categories section-card-grid--compact` |
+| 专业课程 | `docs/course/major/index.md` | `section-card-grid section-card-grid--compact` |
+| 通识课程 | `docs/course/general/index.md` | `section-card-grid section-card-grid--compact` |
+| 其他课程文章 | `docs/course/other/index.md` | `section-card-grid section-card-grid--compact` |
+| 一路走来首页 | `docs/journey/index.md` | `section-card-grid section-card-grid--categories` |
+| 今日大学习 / 月份列表 | `docs/journey/study/index.md` | `section-card-grid section-card-grid--compact` |
+| 文字 | `docs/journey/notes/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 足迹 | `docs/journey/footprints/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 搬运 | `docs/journey/reposts/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 收藏首页 | `docs/collection/index.md` | `section-card-grid section-card-grid--categories` |
+| 摄影 | `docs/collection/photography/index.md` | `section-card-grid`，普通高度 |
+| 歌词 | `docs/collection/lyrics/index.md` | `section-card-grid section-card-grid--lyrics` |
+| 文女士 | `docs/collection/ms-wen/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| Y&M | `docs/collection/y-and-m/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 藏品 | `docs/collection/treasures/index.md` | `section-card-grid`，与摄影一致的普通高度，不能使用 compact |
+| 友链 | `docs/friends/index.md` | `section-card-grid section-card-grid--friends` |
+| 关于、留言板 | `docs/about/index.md`、`docs/guestbook/index.md` | 普通正文，无需强行添加卡片 |
+
+“普通卡片”指仅使用 `section-card-grid`。新建收藏子栏目没有特别要求时沿用普通卡片，不能复制课程的矮卡片。无文章时使用空白提示区，不创建指向不存在文章的占位链接。
+
+### 卡片高度与列数
+
+以下高度是卡片顶部纹理区域的高度，不是整张卡片的固定高度。整张卡片会随标题、简介和换行变化，不强制裁切标题或固定总高度。
+
+| 样式 | 顶部纹理高度 | 屏幕宽度 641～1599px | 屏幕宽度 ≥1600px | 屏幕宽度 ≤640px |
+| --- | --- | --- | --- | --- |
+| 普通卡片 | 76px | 每行 2 张 | 每行 3 张 | 每行 1 张 |
+| 分类卡片 `--categories` | 100px | 每行 2 张 | 每行 3 张 | 每行 1 张 |
+| 紧凑卡片 `--compact` | 28px | 每行 2 张 | 每行 2 张 | 每行 1 张 |
+| 歌词卡片 `--lyrics` | 90px，唱片纹理 | 每行 2 张 | 每行 3 张 | 每行 1 张 |
+| 友链卡片 `--friends` | 58px | 每行 2 张 | 每行 2 张 | 每行 1 张 |
+
+课程首页虽然同时包含 `--categories` 和 `--compact`，最终以 compact 的 28px 纹理高度及紧凑间距为准。
+
+普通卡片纹理下方间距为 `1rem`、底部内边距为 `1.1rem`；紧凑卡片分别为 `0.6rem`、`0.65rem`。修改某个板块时优先调整该板块的容器，不直接修改全站普通卡片。
+
+`section-card-grid--single` 是遗留单列样式，目前没有页面使用。不要因为只有一篇文章就添加它，也不要把月份列表改回单列。
+
+### 卡片文字和写法
+
+- 只保留标题和一段简介，不加卡片底部的“浏览”“阅读”“课程分享”等第三行。
+- 歌词卡片的简介使用作品名或歌手名，不写统一的“日语歌词与假名注音……”介绍。
+- 专业课程卡片的简介使用对应课程的英文名称。
+- 保留整张卡片可点击的现有行为，不额外嵌套按钮、多个链接或图片封面；需要封面时按用户要求另行设计。
+- 简介必须是独立段落，前面缩进四个空格，不能写成与标题同一行的“标题 — 简介”。
+
+普通卡片写法如下。`markdown="1"`、空行和缩进均须保留：
+
+```markdown
+<div class="section-card-grid" markdown="1">
+
+- [文章标题](article.md)
+
+    一句话简介。
+
+</div>
+```
+
+课程和月份列表将容器替换为 `class="section-card-grid section-card-grid--compact"`。歌词、友链、一级分类入口按上表选择，不混用修饰类。
+
+空栏目使用 `section-empty`，提示区最小高度为 240px。有真实文章后替换成对应卡片容器。
+
+## 3. 文章正文与特殊内容
+
+### 通用正文
+
+- 复制 `templates/article.md` 新建普通文章，保留标题、正文和末尾返回区域。
+- 全局正文基准字号 16px、行高 1.8；普通一级标题 32px，二级标题 26px。栏目标题和首页有独立覆盖，以现有样式为准。
+- 主背景为深灰绿色 `#20221f`，正文为米白色 `#e6e1d7`，强调色为金色 `#d5b27c`，卡片背景为 `#272a24`。
+- 不在每篇文章中重复添加全局字体、背景、宽度或导航样式；局部排版需求单独处理。
+- 普通课程分享沿用“任课教师、学分、课程类别、成绩、学期 → 课程总结与建议及教师评价 → 相关资料”的结构。其他分类的普通文章不强制套用课程分享结构。
+- 空白文章只保留必要的 front matter、标题和返回链接，不替用户编写正文。
+
+### 摄影照片
+
+所有摄影照片水平居中、保持原始比例，不裁切；宽度不超过正文，最大高度为 `85svh`。示例路径按实际文章位置调整：
+
+```markdown
+![照片说明](../../imgs/collection/photo1/1.jpg){ .photography-image loading="lazy" decoding="async" }
+```
+
+首张照片可使用 `loading="eager"`，其余沿用 `lazy`。注意 `.JPG` 与 `.jpg` 的大小写；仅修改显示样式不会压缩原文件。未经用户要求，不压缩或覆盖原图。
+
+### 歌词与假名
+
+歌词正文放在 `lyrics` 容器中，假名使用 ruby，保留现有分行和段落：
+
+```html
+<div class="lyrics">
+  <p><ruby>心<rt>こころ</rt></ruby><br>下一行歌词</p>
+</div>
+```
+
+歌词行高 2.6，段落下间距 `1.8em`，注音字号为正文的 `0.55em`。样式仅影响歌词容器，不套用到其他文章。
+
+## 4. 返回区域与评论
+
+文章末尾必须有返回所属列表的链接。列表页已有返回上级链接时也使用同一格式：
+
+```markdown
+[返回所属栏目列表](index.md)
+{ .article-backlink }
+```
+
+属性行必须紧接链接行。上方细线、`2rem` 顶部外边距、`1.25rem` 顶部内边距和 `4rem` 底部空白由 `.article-backlink` 提供；不要额外叠加 `---` 或 `<hr>`。子栏目返回上级通常使用 `../index.md`。主页及没有返回链接的一级入口不强制加返回区域。
+
+Giscus 由统一模板渲染：课程、一路走来、收藏下的非 `index.md` 文章默认开启，列表默认关闭；留言板显式开启。使用 front matter 的 `comments: false` 可关闭某页，不在正文重复粘贴脚本。
+
+收藏统一使用 `docs/collection/`，原有照片位于 `docs/imgs/collection/`。原艺术文章中的 `comment_path` 和 `hooks/legacy_urls.py` 用于兼容旧评论及旧网址，请保留。新文章不要复制旧文章的 `comment_path`，否则可能串到别篇文章的评论。
+
+## 5. 样式由哪些文件负责
+
+| 文件 | 负责内容 |
+| --- | --- |
+| `docs/stylesheets/extra.css` | 全站配色、正文字体、滚动条预留、返回区域 |
+| `docs/stylesheets/navigation.css` | 顶部导航、侧栏页面留白、入口标题错位和移动端布局 |
+| `docs/stylesheets/home.css` | 首页头像、个人介绍和栏目入口；不用于普通文章 |
+| `docs/stylesheets/sections.css` | 栏目标题、普通/紧凑/歌词/友链卡片、列数和空白提示区 |
+| `docs/stylesheets/photography.css` | 摄影照片居中与尺寸限制 |
+| `docs/stylesheets/lyrics.css` | 歌词行距和假名注音 |
+| `docs/stylesheets/comments.css` | 评论区域的文字和留白 |
+| `overrides/main.html` | 顶部导航的统一结构 |
+| `overrides/partials/comments.html` | 评论是否显示、Giscus 参数与旧评论关联 |
+| `mkdocs.yml` | 导航层级、主题、样式加载顺序和评论配置 |
+
+## 6. 每次新建时的操作顺序
+
+1. 查本文件的板块对照表，确认新建的是一级入口、二级列表还是文章；打开指定参考页。
+2. 普通列表复制 `templates/list-standard.md`；课程或今日大学习列表复制 `templates/list-compact.md`；无文章列表复制 `templates/list-empty.md`；文章复制 `templates/article.md`。
+3. 修改标题、英文标识、简介、真实文章链接和末尾返回目标。模板中的占位路径必须替换成实际存在的文件。
+4. 在所属栏目列表中添加入口，并在 `mkdocs.yml` 对应分组登记新页面，确保文章能显示左侧导航。
+5. 核对没有误用 compact、没有因文章数量而添加 single、没有在二级列表或文章中隐藏 navigation。
+6. 运行 `.venv/Scripts/python.exe -m mkdocs build --strict`，检查链接、图片、导航及返回区域；样式改动再检查对应页面的本地效果。
+7. 用户更改某板块规则后同步修改本文件及受影响的模板。只有用户要求提交时才提交、推送。

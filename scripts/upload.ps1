@@ -1,4 +1,8 @@
-﻿$ErrorActionPreference = 'Stop'
+﻿param(
+    [switch]$CheckOnly
+)
+
+$ErrorActionPreference = 'Stop'
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 [Console]::OutputEncoding = $utf8
 $OutputEncoding = $utf8
@@ -13,8 +17,24 @@ try {
     }
 
     Write-Host '=== 网站内容上传 ===' -ForegroundColor Cyan
-    Write-Host '本次上传 docs 文件夹中的文章、图片和样式改动。'
+    Write-Host '本次一起上传文章、图片、导航配置、主题模板和发布所需的辅助文件。'
+    Write-Host '本地 Python 环境、生成的网站和日志不会上传。'
     Write-Host ''
+
+    # 使用明确的网站文件范围，避免漏掉配置，又不上传无关的本地文件。
+    $uploadCandidates = @(
+        'docs', 'overrides', 'hooks', 'templates', '.github/workflows',
+        'mkdocs.yml', 'requirements.txt', 'scripts', 'upload.cmd',
+        'start-preview.cmd', '.gitignore', 'README.md', 'AGENTS.md', 'STYLE_GUIDE.md'
+    )
+    $uploadPaths = @()
+    foreach ($path in $uploadCandidates) {
+        $trackedFiles = @(& git ls-files -- $path)
+        if ($LASTEXITCODE -ne 0) { throw '读取网站文件范围失败，已停止上传。' }
+        if ((Test-Path -LiteralPath $path) -or $trackedFiles.Count -gt 0) {
+            $uploadPaths += $path
+        }
+    }
 
     Write-Host '[1/4] 检查网站能否正常生成……'
     $sitePython = Join-Path (Get-Location) '.venv\Scripts\python.exe'
@@ -24,6 +44,15 @@ try {
     & $sitePython -m mkdocs build --strict
     if ($LASTEXITCODE -ne 0) {
         throw '网站检查未通过，本次尚未提交或推送。请先修复上面的错误或 WARNING；删除文章后，也要删除 mkdocs.yml 中对应的导航。'
+    }
+
+    if ($CheckOnly) {
+        Write-Host ''
+        Write-Host '网站检查通过。以下改动会由上传脚本一并处理：' -ForegroundColor Green
+        & git status --short -- @uploadPaths
+        if ($LASTEXITCODE -ne 0) { throw '读取改动列表失败。' }
+        Write-Host '本次仅检查，没有暂存、提交或推送任何文件。'
+        exit 0
     }
 
     Write-Host ''
@@ -43,11 +72,11 @@ try {
     }
 
     Write-Host ''
-    Write-Host '[2/4] 添加 docs 中的改动……'
-    & git add -- docs
+    Write-Host '[2/4] 添加网站内容和配置改动……'
+    & git add -A -- @uploadPaths
     if ($LASTEXITCODE -ne 0) { throw '添加文件失败，已停止上传。请查看上面的 Git 提示。' }
 
-    & git diff --cached --quiet -- docs
+    & git diff --cached --quiet -- @uploadPaths
     $diffExit = $LASTEXITCODE
     if ($diffExit -eq 1) {
         Write-Host ('[3/4] 提交：' + $message)
@@ -55,8 +84,8 @@ try {
         $messageFile = [System.IO.Path]::GetTempFileName()
         try {
             [System.IO.File]::WriteAllText($messageFile, $message, $utf8)
-            # 只提交 docs，保留其他文件已有的暂存状态。
-            & git commit --only --file $messageFile -- docs
+            # 只提交上面列出的网站文件，保留范围外文件已有的暂存状态。
+            & git commit --only --file $messageFile -- @uploadPaths
             if ($LASTEXITCODE -ne 0) { throw '提交失败，已停止上传。请查看上面的 Git 提示。' }
         }
         finally {
@@ -66,7 +95,7 @@ try {
         }
     }
     elseif ($diffExit -eq 0) {
-        Write-Host '[3/4] docs 没有新改动，跳过创建提交；继续推送已有提交。'
+        Write-Host '[3/4] 网站内容和配置没有新改动，跳过创建提交；继续推送已有提交。'
     }
     else {
         throw '检查文件改动失败，已停止上传。'

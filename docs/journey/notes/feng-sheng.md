@@ -10,7 +10,7 @@ comments: true
 
 注意：这里讲的是20年上映的电视剧版的《风声》，可能有点冷门，因为站里没搜到相关的帖子。08年还有一部电影版的《风声》剧情很不一样，但也很不错。这是海报
 
-![风声，原文配图 1](../../imgs/journey/feng-sheng/image-11.png){ .photography-image loading="eager" decoding="async" }
+![风声，原文配图 1](../../imgs/journey/feng-sheng/image-11.jpg){ .photography-image loading="eager" decoding="async" }
 
 ## 写在前面
 
@@ -30,7 +30,7 @@ comments: true
 
 今天先写这么多吧，之后慢慢施工。放个玉姐镇楼。细心的朋友应该会发现我头像就是这里来的
 
-![风声，原文配图 3](../../imgs/journey/feng-sheng/image-06.png){ .photography-image loading="lazy" decoding="async" }
+![风声，原文配图 3](../../imgs/journey/feng-sheng/image-06.jpg){ .photography-image loading="lazy" decoding="async" }
 
 后面的部分都会有剧透了，注意选择要不要看完吧
 
@@ -85,17 +85,17 @@ comments: true
 
 顾晓梦最大的遗憾可能就是她从没见过冬天的李宁玉。
 
-![风声，原文配图 11](../../imgs/journey/feng-sheng/image-02.png){ .photography-image loading="lazy" decoding="async" }
+![风声，原文配图 11](../../imgs/journey/feng-sheng/image-02.jpg){ .photography-image loading="lazy" decoding="async" }
 
 
 
-![风声，原文配图 12](../../imgs/journey/feng-sheng/image-12.gif){ .photography-image loading="lazy" decoding="async" }
+![风声，原文配图 12](../../imgs/journey/feng-sheng/image-12.webp){ .photography-image loading="lazy" decoding="async" }
 
 
 
 ![风声，原文配图 13](../../imgs/journey/feng-sheng/image-09.jpeg){ .photography-image loading="lazy" decoding="async" }
 
-![风声，原文配图 14](../../imgs/journey/feng-sheng/image-05.gif){ .photography-image loading="lazy" decoding="async" }
+![风声，原文配图 14](../../imgs/journey/feng-sheng/image-05.webp){ .photography-image loading="lazy" decoding="async" }
 
 ## 碎碎念
 

@@ -28,11 +28,11 @@ comments: true
 
 这一幕让我想到石头门，同样是时间系能力，伦太郎能保留时间跳跃前后的记忆，但是助手不行，所以每次伦太郎都要向助手重新解释一切。虽然“接下来我说的会很离谱”，但是依然选择相信对方。无论是助手还是安岚，那种“我相信你，同时我也坚信下一个循环中，即使我没有记忆，但还会相信你一次”的感觉。
 
-![《不眠日》，少见的科幻悬疑，原文配图 1](../../imgs/journey/bu-mian-ri/image-07.png){ .photography-image loading="eager" decoding="async" }
+![《不眠日》，少见的科幻悬疑，原文配图 1](../../imgs/journey/bu-mian-ri/image-07.jpg){ .photography-image loading="eager" decoding="async" }
 
 
 
-![《不眠日》，少见的科幻悬疑，原文配图 2](../../imgs/journey/bu-mian-ri/image-05.png){ .photography-image loading="lazy" decoding="async" }
+![《不眠日》，少见的科幻悬疑，原文配图 2](../../imgs/journey/bu-mian-ri/image-05.jpg){ .photography-image loading="lazy" decoding="async" }
 
 ## 时间系能力对精神带来的影响
 
@@ -86,7 +86,7 @@ comments: true
 
 这个问题其实一直没有正面回答过，虽然结尾烟花那一幕算是确认关系，但我还是觉得这可能会有回收
 
-![《不眠日》，少见的科幻悬疑，原文配图 3](../../imgs/journey/bu-mian-ri/image-03.png){ .photography-image loading="lazy" decoding="async" }
+![《不眠日》，少见的科幻悬疑，原文配图 3](../../imgs/journey/bu-mian-ri/image-03.jpg){ .photography-image loading="lazy" decoding="async" }
 
 
 
@@ -100,15 +100,15 @@ comments: true
 
 疑惑小猫
 
-![《不眠日》，少见的科幻悬疑，原文配图 6](../../imgs/journey/bu-mian-ri/image-08.png){ .photography-image loading="lazy" decoding="async" }
+![《不眠日》，少见的科幻悬疑，原文配图 6](../../imgs/journey/bu-mian-ri/image-08.jpg){ .photography-image loading="lazy" decoding="async" }
 
 应该是反派发现男女主关系的地方
 
-![《不眠日》，少见的科幻悬疑，原文配图 7](../../imgs/journey/bu-mian-ri/image-06.png){ .photography-image loading="lazy" decoding="async" }
+![《不眠日》，少见的科幻悬疑，原文配图 7](../../imgs/journey/bu-mian-ri/image-06.jpg){ .photography-image loading="lazy" decoding="async" }
 
 
 
-![《不眠日》，少见的科幻悬疑，原文配图 8](../../imgs/journey/bu-mian-ri/image-04.png){ .photography-image loading="lazy" decoding="async" }
+![《不眠日》，少见的科幻悬疑，原文配图 8](../../imgs/journey/bu-mian-ri/image-04.jpg){ .photography-image loading="lazy" decoding="async" }
 
 2026-05-10
 

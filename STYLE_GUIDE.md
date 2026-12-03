@@ -52,7 +52,7 @@ hide:
 | 收藏首页 | `docs/collection/index.md` | `section-card-grid section-card-grid--categories` |
 | 摄影 | `docs/collection/photography/index.md` | `section-card-grid`，普通高度 |
 | 歌词 | `docs/collection/lyrics/index.md` | `section-card-grid section-card-grid--lyrics` |
-| 文女士 | `docs/collection/ms-wen/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 文女士 | `docs/collection/ms-wen/index.md` | 直接展示相册，使用 `.photography-image` 居中，不使用卡片或空白提示区 |
 | Y&M | `docs/collection/y-and-m/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
 | 藏品 | `docs/collection/treasures/index.md` | `section-card-grid`，与摄影一致的普通高度，不能使用 compact |
 | 友链 | `docs/friends/index.md` | `section-card-grid section-card-grid--friends` |
@@ -113,9 +113,9 @@ hide:
 - 普通课程分享沿用“任课教师、学分、课程类别、成绩、学期 → 课程总结与建议及教师评价 → 相关资料”的结构。其他分类的普通文章不强制套用课程分享结构。
 - 空白文章只保留必要的 front matter、标题和返回链接，不替用户编写正文。
 
-### 摄影与藏品照片
+### 摄影、藏品与文女士相册
 
-摄影和藏品正文的照片统一使用 `.photography-image`，水平居中、保持原始比例，不裁切；宽度不超过正文，最大高度为 `85svh`。示例路径按实际文章位置调整：
+摄影、藏品正文和文女士相册的照片统一使用 `.photography-image`，水平居中、保持原始比例，不裁切；宽度不超过正文，最大高度为 `85svh`。示例路径按实际文章位置调整：
 
 ```markdown
 ![照片说明](../../imgs/collection/photo1/1.jpg){ .photography-image loading="lazy" decoding="async" }
@@ -124,6 +124,8 @@ hide:
 首张照片可使用 `loading="eager"`，其余沿用 `lazy`。注意 `.JPG` 与 `.jpg` 的大小写；仅修改显示样式不会压缩原文件。未经用户要求，不压缩或覆盖原图。
 
 藏品照片按对应文件夹放入文章：`treasure1` 对应 `item-01.md`（Asuka&Rei），`treasure2` 对应 `item-02.md`（Decade）。按照片文件名顺序插入，数字文件名按数值排序。文章改标题时同步修改 `mkdocs.yml` 与所属列表的显示名称，保留文章路径和原有评论关联。
+
+`docs/imgs/collection/wen/` 的图片直接放入 `docs/collection/ms-wen/index.md` 相册，按文件名编号的数值顺序展示，保留实际扩展名大小写。页面保留左侧导航和末尾返回收藏首页的链接。
 
 ### 歌词与假名
 

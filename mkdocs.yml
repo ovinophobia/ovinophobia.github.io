@@ -50,7 +50,10 @@ nav:
           - journey/study/index.md
           - 2026.12: journey/study/2026-12.md
           - 2026.11: journey/study/2026-11.md
-      - 文字: journey/notes/index.md
+      - 文字:
+          - journey/notes/index.md
+          - 《不眠日》，少见的科幻悬疑: journey/notes/bu-mian-ri.md
+          - 0个人走出了裘庄，《风声》: journey/notes/feng-sheng.md
       - 足迹: journey/footprints/index.md
       - 搬运: journey/reposts/index.md
   - 收藏:

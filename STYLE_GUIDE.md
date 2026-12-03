@@ -46,7 +46,7 @@ hide:
 | 其他课程文章 | `docs/course/other/index.md` | `section-card-grid section-card-grid--compact` |
 | 一路走来首页 | `docs/journey/index.md` | `section-card-grid section-card-grid--categories` |
 | 今日大学习 / 月份列表 | `docs/journey/study/index.md` | `section-card-grid section-card-grid--compact` |
-| 文字 | `docs/journey/notes/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 文字 | `docs/journey/notes/index.md` | `section-card-grid`，普通高度 |
 | 足迹 | `docs/journey/footprints/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
 | 搬运 | `docs/journey/reposts/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
 | 收藏首页 | `docs/collection/index.md` | `section-card-grid section-card-grid--categories` |
@@ -122,6 +122,8 @@ hide:
 ```
 
 首张照片可使用 `loading="eager"`，其余沿用 `lazy`。注意 `.JPG` 与 `.jpg` 的大小写；仅修改显示样式不会压缩原文件。未经用户要求，不压缩或覆盖原图。
+
+文字文章从原稿提取的图片按文章分别存放在 `docs/imgs/journey/<文章文件名>/`，在原文相应位置引用；正文配图沿用 `.photography-image`，小尺寸表情保留原尺寸，GIF 保留动画，不把 Word 兼容表示重复当作图片插入。
 
 藏品照片按对应文件夹放入文章：`treasure1` 对应 `item-01.md`（Asuka&Rei），`treasure2` 对应 `item-02.md`（Decade）。按照片文件名顺序插入，数字文件名按数值排序。文章改标题时同步修改 `mkdocs.yml` 与所属列表的显示名称，保留文章路径和原有评论关联。
 

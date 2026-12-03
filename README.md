@@ -13,6 +13,8 @@
 
 ## 修改内容
 
+根目录 `source/` 用于手动存放、删除原始素材，已加入 Git 忽略规则，不会上传。两篇 Word 原稿已转写为 `docs/journey/notes/bu-mian-ri.md` 和 `docs/journey/notes/feng-sheng.md`，配图分别保存在 `docs/imgs/journey/bu-mian-ri/`、`docs/imgs/journey/feng-sheng/`。删除本地原稿不会影响已转写的网页和配图。
+
 新建栏目或文章前，先阅读根目录的 [网站样式规范](STYLE_GUIDE.md)。其中列出了各板块的卡片高度、列数、导航、留白、图片和评论约定；`AGENTS.md` 也已要求每次新建前先查看。普通列表、紧凑列表、空栏目分别提供 `templates/list-standard.md`、`templates/list-compact.md`、`templates/list-empty.md` 模板。
 
 用文本编辑器打开下面的文件，修改文字并保存；预览通常会自动刷新。

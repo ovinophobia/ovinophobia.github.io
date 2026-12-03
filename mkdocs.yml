@@ -71,8 +71,8 @@ nav:
       - "Y&M": collection/y-and-m/index.md
       - 藏品:
           - collection/treasures/index.md
-          - 藏品（一）: collection/treasures/item-01.md
-          - 藏品（二）: collection/treasures/item-02.md
+          - "Asuka&Rei": collection/treasures/item-01.md
+          - Decade: collection/treasures/item-02.md
   - 友链: friends/index.md
   - 留言板: guestbook/index.md
   - 关于: about/index.md

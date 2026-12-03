@@ -33,7 +33,7 @@
 | 文女士 | `docs/collection/ms-wen/index.md` |
 | Y&M | `docs/collection/y-and-m/index.md` |
 | 藏品列表 | `docs/collection/treasures/index.md` |
-| 藏品（一）、藏品（二） | `docs/collection/treasures/item-01.md`、`docs/collection/treasures/item-02.md` |
+| Asuka&Rei、Decade | `docs/collection/treasures/item-01.md`、`docs/collection/treasures/item-02.md` |
 | 友情链接 | `docs/friends/index.md` |
 | 自我介绍 | `docs/about/index.md` |
 | 字号、颜色和页面布局 | `docs/stylesheets/extra.css` |

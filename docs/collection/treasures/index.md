@@ -7,19 +7,21 @@ hide:
 
 # 藏品
 
-记录喜欢并珍藏的物件。
+手办、模型。
+
+
 
 ## 藏品列表
 
 <div class="section-card-grid" markdown="1">
 
-- [藏品（一）](item-01.md)
+- [Asuka&Rei](item-01.md)
 
-    待填写。
+    Evangelion
 
-- [藏品（二）](item-02.md)
+- [Decade](item-02.md)
 
-    待填写。
+    通りすがりの仮面ライダーだ! 覚えておけ!
 
 </div>
 

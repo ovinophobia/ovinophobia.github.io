@@ -48,7 +48,7 @@ hide:
 | 今日大学习 / 月份列表 | `docs/journey/study/index.md` | `section-card-grid section-card-grid--compact` |
 | 文字 | `docs/journey/notes/index.md` | `section-card-grid`，普通高度 |
 | 足迹 | `docs/journey/footprints/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
-| 搬运 | `docs/journey/reposts/index.md` | 暂无文章，使用 `section-empty`；有文章后默认普通卡片 |
+| 搬运 | `docs/journey/reposts/index.md` | `section-card-grid`，普通高度 |
 | 收藏首页 | `docs/collection/index.md` | `section-card-grid section-card-grid--categories` |
 | 摄影 | `docs/collection/photography/index.md` | `section-card-grid`，普通高度 |
 | 歌词 | `docs/collection/lyrics/index.md` | `section-card-grid section-card-grid--lyrics` |
@@ -123,9 +123,9 @@ hide:
 
 首张照片可使用 `loading="eager"`，其余沿用 `lazy`。注意 `.JPG` 与 `.jpg` 的大小写；仅修改显示样式不会压缩原文件。未经用户要求，不压缩或覆盖原图。
 
-文字文章从原稿提取的图片按文章分别存放在 `docs/imgs/journey/<文章文件名>/`，在原文相应位置引用；正文配图沿用 `.photography-image`，小尺寸表情保留原尺寸，动图必须保留动画，不把 Word 兼容表示重复当作图片插入。
+文字和搬运文章从原稿提取的图片按文章分别存放在 `docs/imgs/journey/<文章文件名>/`，在原文相应位置引用；正文配图沿用 `.photography-image`，小尺寸表情保留原尺寸，动图必须保留动画，不把 Word 兼容表示重复当作图片插入。搬运文章保留原稿署名和原文链接，转写时不擅自改写正文。新增空白文章仅保留标题、评论设置和返回链接。
 
-已确认的图片压缩方案：仅处理“收藏”以外已经列出的 14 个大文件。照片型 PNG 转为 JPG，现有大 JPEG 适度重编码；两张大 GIF 改为动态 WebP，保持尺寸、全部帧、每帧时长及循环设置。透明文字条、小表情、头像、课程小图和收藏图片保持原样。静态 JPG 使用质量 90、4:4:4 采样，动态 WebP 使用质量 88，均不缩小像素尺寸。原文件和对比页位于被 Git 忽略的 `source/image-optimization-2026-12-03/`，仅在本地保留、不上传；不将本次参数自动套用到其他图片。
+已确认的图片压缩方案：仅处理“收藏”以外已经列出的 14 个大文件。照片型 PNG 转为 JPG，现有大 JPEG 适度重编码；两张大 GIF 改为动态 WebP，保持尺寸、全部帧、每帧时长及循环设置。透明文字条、小表情、头像、课程小图和收藏图片保持原样。静态 JPG 使用质量 90、4:4:4 采样，动态 WebP 使用质量 88，均不缩小像素尺寸。原图备份位于被 Git 忽略的 `source/image-optimization-2026-12-03/originals/`，仅在本地保留、不上传；对比页、测试图片和重复压缩输出已在检查完成后清理。不将本次参数自动套用到其他图片。
 
 藏品照片按对应文件夹放入文章：`treasure1` 对应 `item-01.md`（Asuka&Rei），`treasure2` 对应 `item-02.md`（Decade）。按照片文件名顺序插入，数字文件名按数值排序。文章改标题时同步修改 `mkdocs.yml` 与所属列表的显示名称，保留文章路径和原有评论关联。
 
@@ -160,6 +160,12 @@ Giscus 由统一模板渲染：课程、一路走来、收藏下的非 `index.md
 
 ## 5. 样式由哪些文件负责
 
+### 通用链接规则
+
+所有外部网站链接在新标签页打开，构建时由 `hooks/external_links.py` 自动添加 `target="_blank"` 和 `rel="noopener noreferrer"`，保留已有的其他 rel 属性。这条规则覆盖正文引用、原文来源、友链以及主题模板中的外链，未来新建的文章自动适用；Markdown 和 HTML 链接都不必重复手工添加属性。
+
+外链按 `mkdocs.yml` 中 `site_url` 的域名判断。站内绝对地址、相对地址、导航卡片、返回链接和页内定位保持原有行为。邮件、电话等非网页协议不套用网页新标签页规则。
+
 | 文件 | 负责内容 |
 | --- | --- |
 | `docs/stylesheets/extra.css` | 全站配色、正文字体、滚动条预留、返回区域 |
@@ -171,6 +177,7 @@ Giscus 由统一模板渲染：课程、一路走来、收藏下的非 `index.md
 | `docs/stylesheets/comments.css` | 评论区域的文字和留白 |
 | `overrides/main.html` | 顶部导航的统一结构 |
 | `overrides/partials/comments.html` | 评论是否显示、Giscus 参数与旧评论关联 |
+| `hooks/external_links.py` | 全站外部网站链接在新标签页打开 |
 | `mkdocs.yml` | 导航层级、主题、样式加载顺序和评论配置 |
 
 ## 6. 每次新建时的操作顺序

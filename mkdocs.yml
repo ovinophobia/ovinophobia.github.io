@@ -55,7 +55,17 @@ nav:
           - 《不眠日》，少见的科幻悬疑: journey/notes/bu-mian-ri.md
           - 0个人走出了裘庄，《风声》: journey/notes/feng-sheng.md
       - 足迹: journey/footprints/index.md
-      - 搬运: journey/reposts/index.md
+      - 搬运:
+          - journey/reposts/index.md
+          - 关于这个板块: journey/reposts/untitled.md
+          - 京吹政治学：北宇治群像的特别之处（草稿）: journey/reposts/hibikilogy-kitauji.md
+          - "多番联谈：巨人、京紫、京吹": journey/reposts/anime-discussion.md
+          - "世界的残酷本相：《进击的巨人》": journey/reposts/attack-on-titan.md
+          - "如果没有那场灾难，故事或许会有不同的结局": journey/reposts/sound-euphonium-season-three.md
+          - "“八年，我终于再见到了你”：《你的名字。》": journey/reposts/your-name-eight-years.md
+          - "剧版《百年孤独》，下雨了": journey/reposts/one-hundred-years-of-solitude.md
+          - "执互利之剑，破孤岛迷雾": journey/reposts/mutual-benefit-essay.md
+          - "The Call Of Home": journey/reposts/the-call-of-home.md
   - 收藏:
       - collection/index.md
       - 摄影:
@@ -84,6 +94,7 @@ plugins: []
 
 hooks:
   - hooks/legacy_urls.py
+  - hooks/external_links.py
 
 markdown_extensions:
   - admonition

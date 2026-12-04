@@ -13,6 +13,8 @@
 
 ## 修改内容
 
+全站外部网站链接已统一为新标签页打开，规则在构建时自动应用，今后新增外链也会生效。站内导航、文章卡片、返回链接和页内目录保持原有打开方式，无需手工逐条设置。
+
 根目录 `source/` 用于手动存放、删除原始素材，已加入 Git 忽略规则，不会上传。两篇 Word 原稿已转写为 `docs/journey/notes/bu-mian-ri.md` 和 `docs/journey/notes/feng-sheng.md`，配图分别保存在 `docs/imgs/journey/bu-mian-ri/`、`docs/imgs/journey/feng-sheng/`。删除本地原稿不会影响已转写的网页和配图。
 
 新建栏目或文章前，先阅读根目录的 [网站样式规范](STYLE_GUIDE.md)。其中列出了各板块的卡片高度、列数、导航、留白、图片和评论约定；`AGENTS.md` 也已要求每次新建前先查看。普通列表、紧凑列表、空栏目分别提供 `templates/list-standard.md`、`templates/list-compact.md`、`templates/list-empty.md` 模板。
@@ -125,6 +127,8 @@ Markdown 常用写法：`# 大标题`、`## 小标题`、`**加粗**`、`- 列�
 简介前保留四个空格，段落之间空一行。卡片仅保留标题与简介，不添加末尾的“浏览”“阅读”等提示行；歌词卡片用作品名或歌手名作为简介。保留容器标签，文末的返回链接放在 `</div>` 之后。只添加真实存在的文章链接；暂时没有文章的栏目保持留白提示。
 
 ## 在“一路走来”中写文章
+
+“搬运”栏目已转写八篇 Word 原稿，文章位于 `docs/journey/reposts/`，配图按文章分别存放在 `docs/imgs/journey/` 下对应的文件夹，原稿中的署名和来源链接已保留。“关于这个板块”为 `docs/journey/reposts/untitled.md`，排在第一位；《京吹政治学：北宇治群像的特别之处》为 `docs/journey/reposts/hibikilogy-kitauji.md`，排在第二位。修改文章标题后请同步修改搬运列表中的卡片标题和 `mkdocs.yml` 中的导航名称。
 
 导航中的“一路走来”包含“今日大学习”“文字”“足迹”“搬运”四个子栏目。
 

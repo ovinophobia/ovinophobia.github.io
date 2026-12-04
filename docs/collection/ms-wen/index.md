@@ -3,13 +3,13 @@ hide:
   - toc
 ---
 
-<p class="section-overline">COLLECTION / MS. WEN</p>
+<p class="section-overline">COLLECTION / Janice Man</p>
 
 # 文女士
 
-留给文女士的收藏。
+如果你也喜欢文咏珊。
 
-## 相册
+*来自xhs和wb*
 
 ![文女士收藏，照片 1](../../imgs/collection/wen/1.jpg){ .photography-image loading="eager" decoding="async" }
 
@@ -19,6 +19,8 @@ hide:
 
 ![文女士收藏，照片 4](../../imgs/collection/wen/4.JPG){ .photography-image loading="lazy" decoding="async" }
 
+![文女士收藏，照片 4-1](../../imgs/collection/wen/4-1.jpg){ .photography-image loading="lazy" decoding="async" }
+
 ![文女士收藏，照片 5](../../imgs/collection/wen/5.JPG){ .photography-image loading="lazy" decoding="async" }
 
 ![文女士收藏，照片 6](../../imgs/collection/wen/6.jpg){ .photography-image loading="lazy" decoding="async" }
@@ -26,6 +28,8 @@ hide:
 ![文女士收藏，照片 7](../../imgs/collection/wen/7.jpg){ .photography-image loading="lazy" decoding="async" }
 
 ![文女士收藏，照片 8](../../imgs/collection/wen/8.jpg){ .photography-image loading="lazy" decoding="async" }
+
+![文女士收藏，照片 9](../../imgs/collection/wen/9.JPG){ .photography-image loading="lazy" decoding="async" }
 
 ![文女士收藏，照片 10](../../imgs/collection/wen/10.jpg){ .photography-image loading="lazy" decoding="async" }
 
@@ -82,6 +86,12 @@ hide:
 ![文女士收藏，照片 36](../../imgs/collection/wen/36.jpg){ .photography-image loading="lazy" decoding="async" }
 
 ![文女士收藏，照片 37](../../imgs/collection/wen/37.JPG){ .photography-image loading="lazy" decoding="async" }
+
+![文女士收藏，照片 38](../../imgs/collection/wen/38.jpg){ .photography-image loading="lazy" decoding="async" }
+
+![文女士收藏，照片 39](../../imgs/collection/wen/39.jpg){ .photography-image loading="lazy" decoding="async" }
+
+![文女士收藏，照片 40](../../imgs/collection/wen/40.JPG){ .photography-image loading="lazy" decoding="async" }
 
 [返回收藏首页](../index.md)
 { .article-backlink }

@@ -93,5 +93,7 @@ hide:
 
 ![文女士收藏，照片 40](../../imgs/collection/wen/40.JPG){ .photography-image loading="lazy" decoding="async" }
 
+![文女士收藏，照片 41](../../imgs/collection/wen/41.JPG){ .photography-image loading="lazy" decoding="async" }
+
 [返回收藏首页](../index.md)
 { .article-backlink }

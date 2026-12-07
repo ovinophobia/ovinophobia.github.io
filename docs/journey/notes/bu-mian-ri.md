@@ -1,5 +1,6 @@
 ---
 comments: true
+category: screen
 ---
 
 # 《不眠日》，少见的科幻悬疑

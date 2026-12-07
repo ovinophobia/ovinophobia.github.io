@@ -60,6 +60,18 @@ hide:
 
 “普通卡片”指仅使用 `section-card-grid`。新建收藏子栏目没有特别要求时沿用普通卡片，不能复制课程的矮卡片。无文章时使用空白提示区，不创建指向不存在文章的占位链接。
 
+### 文字分类索引
+
+“文字”的“随笔”“影视”是同一文章列表的筛选辅助，不是新的子栏目，不新建分类文件夹或分类页面。文章继续保留在 `docs/journey/notes/`，保留现有网址及评论关联，列表继续使用普通 `section-card-grid` 高度和列数。
+
+- `docs/journey/notes/index.md` 提供“全部／随笔／影视”筛选；`#essays` 对应随笔，`#screen` 对应影视，默认显示全部。选择分类后只显示对应卡片，浏览器前进、后退也会恢复分类；关闭 JavaScript 时仍展示全部文章。
+- 分类名称和标识集中在 `mkdocs.yml` 的 `extra.writing_categories`。`hooks/writing_categories.py` 在“文字”侧边栏文章前插入分类快捷链接，链接回文字首页并选择分类，不引入新的导航层级。侧栏用“分类索引”标识横排小标签，下方用细线和“文章列表”标识竖排文章链接，不能把分类显示为与文章相同的普通竖排链接；样式由 `navigation.css` 负责。首页仍沿用原有筛选控件。
+- 新建文字文章时，使用普通文章模板，在 front matter 添加 `category: essays`（随笔）或 `category: screen`（影视），并在 `mkdocs.yml` 的“文字”分组登记文章。
+- 首页新增卡片时，在标题链接后附加 `{ data-writing-category="essays" }` 或 `{ data-writing-category="screen" }`，与文章分类一致。卡片容器保留 `data-writing-list`，筛选控件保留 `data-writing-filter`。
+- “文字”首页的 `data-writing-list` 是所有分类的外层容器；每个分类用 `section.writing-group` 包裹，设置 `data-writing-group="essays"` 或 `"screen"`，内部先写三级标题“随笔”或“影视”，再放普通 `section-card-grid`。每组上方由 CSS 提供细横线，将不同分类分开；新增文章加入对应组，不混排。筛选时同时隐藏不匹配的卡片及整个空分组，避免留下无文章的标题和分隔线。不要在组间重复添加 `---` 或 `<hr>`。
+- 随笔末尾可使用 `[返回文字列表](index.md#essays)`，影视使用 `index.md#screen`，下一行均保留 `{ .article-backlink }`。现有返回文字首页的链接也可保留。
+- 修改分类名称或标识时，同步更新配置、首页筛选、卡片属性及文章分类。不要把筛选标签做成分类卡片，不改变普通卡片高度。
+
 ### 卡片高度与列数
 
 以下高度是卡片顶部纹理区域的高度，不是整张卡片的固定高度。整张卡片会随标题、简介和换行变化，不强制裁切标题或固定总高度。
@@ -178,6 +190,8 @@ Giscus 由统一模板渲染：课程、一路走来、收藏下的非 `index.md
 | `overrides/main.html` | 顶部导航的统一结构 |
 | `overrides/partials/comments.html` | 评论是否显示、Giscus 参数与旧评论关联 |
 | `hooks/external_links.py` | 全站外部网站链接在新标签页打开 |
+| `hooks/writing_categories.py` | 文字侧边栏分类快捷入口，不新增页面层级 |
+| `docs/javascripts/writing-filter.js` | 文字首页分类筛选及浏览器前进、后退状态 |
 | `mkdocs.yml` | 导航层级、主题、样式加载顺序和评论配置 |
 
 ## 6. 每次新建时的操作顺序

@@ -1,5 +1,6 @@
 ---
 comments: true
+category: screen
 ---
 
 # 0个人走出了裘庄，《风声》

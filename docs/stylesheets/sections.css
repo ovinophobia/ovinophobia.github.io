@@ -1,3 +1,58 @@
+/* 文字分类是筛选辅助，沿用普通卡片，不创建额外栏目页面。 */
+.md-typeset .writing-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0.5rem;
+}
+
+.md-typeset .writing-filter a {
+  scroll-margin-top: 6rem;
+  padding: 0.25rem 0.9rem;
+  border: 1px solid rgba(213, 178, 124, 0.3);
+  border-radius: 2rem;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .writing-filter a[aria-current],
+.md-typeset .writing-filter a:hover {
+  color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  background: rgba(213, 178, 124, 0.08);
+}
+
+.md-typeset .writing-filter a:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 3px;
+}
+
+.md-typeset .writing-filter-status {
+  color: var(--md-default-fg-color--light);
+  font-size: 0.7rem;
+}
+
+.md-typeset [data-writing-list] li[hidden],
+.md-typeset .writing-group[hidden] {
+  display: none;
+}
+
+.md-typeset .writing-group {
+  margin-top: 1.6rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+}
+
+.md-typeset .writing-group > h3 {
+  margin: 0 0 1rem;
+  color: var(--md-accent-fg-color);
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+.md-typeset .writing-group > .section-card-grid {
+  margin-top: 0;
+}
+
 /* 栏目页：Markdown 列表仍是内容来源，统一排成文章卡片。 */
 .md-typeset:has(.section-card-grid, .section-empty) > h1 {
   margin: 0.4rem 0 1.2rem;

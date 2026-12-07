@@ -1,3 +1,56 @@
+/* 文字侧栏：分类显示为横排标签，文章保留竖排链接。仅匹配该筛选组。 */
+.md-sidebar--primary .md-nav__list:has(> li > a[href$="#essays"]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.md-sidebar--primary .md-nav__list:has(> li > a[href$="#essays"])::before {
+  content: "分类索引";
+  flex-basis: 100%;
+  margin-top: 0.45rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+}
+
+.md-sidebar--primary .md-nav__list:has(> li > a[href$="#essays"]) > li {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.md-sidebar--primary .md-nav__list:has(> li > a[href$="#essays"]) > li:has(> a:is([href$="#all"], [href$="#essays"], [href$="#screen"])) {
+  flex-basis: auto;
+}
+
+.md-sidebar--primary li > a:is([href$="#all"], [href$="#essays"], [href$="#screen"]) {
+  display: inline-flex;
+  margin: 0;
+  padding: 0.25rem 0.55rem;
+  border: 1px solid rgba(213, 178, 124, 0.28);
+  border-radius: 1rem;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.65rem;
+}
+
+.md-sidebar--primary li > a:is([href$="#all"], [href$="#essays"], [href$="#screen"]):is(:hover, .md-nav__link--active) {
+  color: var(--md-accent-fg-color);
+  border-color: var(--md-accent-fg-color);
+  background: rgba(213, 178, 124, 0.08);
+}
+
+.md-sidebar--primary li:has(> a[href$="#screen"]) + li::before {
+  content: "文章列表";
+  display: block;
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--md-default-fg-color--lightest);
+  color: var(--md-default-fg-color--light);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+}
+
 /* 顶部只保留一行：左侧站点标识，右侧所有一级栏目。 */
 .md-header__inner.ovino-header__inner {
   display: flex;

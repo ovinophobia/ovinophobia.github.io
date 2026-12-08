@@ -4,6 +4,8 @@ comments: true
 
 # “八年，我终于再见到了你”：《你的名字。》｜杂谈
 
+<p class="article-date">2024.7.23</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/xcl1Lq00Emy4Dq-vkajHTQ">微信公众号原文</a>

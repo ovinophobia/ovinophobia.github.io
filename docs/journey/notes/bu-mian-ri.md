@@ -5,6 +5,8 @@ category: screen
 
 # 《不眠日》，少见的科幻悬疑
 
+<p class="article-date">2026.5.10</p>
+
 [CC98【影视综艺】《不眠日》，少见的科幻悬疑](https://www.cc98.org/topic/6501680){ target="_blank" rel="noopener noreferrer" }
 
 科幻作品多，悬疑作品也多，但是科幻悬疑放在一起的似乎就很少了。一共16集，一下子就看完了，整体感觉还不错。
@@ -111,7 +113,7 @@ category: screen
 
 ![《不眠日》，少见的科幻悬疑，原文配图 8](../../imgs/journey/bu-mian-ri/image-04.jpg){ .photography-image loading="lazy" decoding="async" }
 
-2026-05-10
+
 
 [返回文字列表](index.md)
 { .article-backlink }

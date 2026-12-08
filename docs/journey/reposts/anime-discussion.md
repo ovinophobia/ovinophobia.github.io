@@ -4,6 +4,8 @@ comments: true
 
 # 多番联谈：巨人、京紫、京吹｜非理性讨论①｜杂谈
 
+<p class="article-date">2024.6.27</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/TebitbDfNdpmVjbpxgGlVQ">微信公众号原文</a>

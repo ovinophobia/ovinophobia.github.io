@@ -4,6 +4,8 @@ comments: true
 
 # 执互利之剑，破孤岛迷雾｜一篇作文
 
+<p class="article-date">2024.6.16</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/dR3qPBr8e8iXDDB73F6zfQ">微信公众号原文</a>

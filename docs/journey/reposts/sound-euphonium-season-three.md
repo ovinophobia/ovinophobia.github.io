@@ -4,6 +4,8 @@ comments: true
 
 # 如果没有那场灾难，故事或许会有不同的结局｜非理性讨论①｜杂谈
 
+<p class="article-date">2024.6.30</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/Vf_TaMBvgzcNOK-o_l57-Q">微信公众号原文</a>

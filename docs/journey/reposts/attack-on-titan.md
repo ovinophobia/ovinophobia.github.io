@@ -4,6 +4,8 @@ comments: true
 
 # 世界的残酷本相：《进击的巨人》｜非理性讨论①｜杂谈
 
+<p class="article-date">2024.6.29</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/TmOZvnxJIez47k_yYcilSg">微信公众号原文</a>

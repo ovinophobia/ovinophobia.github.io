@@ -4,6 +4,8 @@ comments: true
 
 # The Call Of Home｜一篇大英作文
 
+<p class="article-date">2024.6.7</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/ECP2EkKbyWLCy7lErizrqw">微信公众号原文</a>

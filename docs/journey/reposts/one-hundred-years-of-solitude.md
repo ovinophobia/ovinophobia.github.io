@@ -4,6 +4,8 @@ comments: true
 
 # 剧版《百年孤独》，下雨了
 
+<p class="article-date">2024.5.12</p>
+
 容膝 / Lisalyza
 
 <a href="https://mp.weixin.qq.com/s/Mx9pDsK_uMPpFEqt-slrFg">微信公众号原文</a>

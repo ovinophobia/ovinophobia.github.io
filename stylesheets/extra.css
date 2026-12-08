@@ -62,6 +62,22 @@ body {
   margin-bottom: 24px;
 }
 
+/* 文章日期：淡金灰文字与左侧短线，仅对显式添加日期的文章生效。 */
+.md-typeset h1:has(+ .article-date) {
+  margin-bottom: 12px;
+}
+
+.md-typeset .article-date {
+  margin: 0 0 0.9rem;
+  padding-left: 12px;
+  border-left: 2px solid rgba(213, 178, 124, 0.45);
+  color: #b9b0a0;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.05em;
+}
+
 /* 二级标题，例如“2026” */
 .md-typeset h2 {
   font-size: 26px;

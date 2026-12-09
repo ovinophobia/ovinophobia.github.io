@@ -49,6 +49,8 @@
 
 # 发布约定
 
+- Obsidian 仓库为 `docs/`；`docs/.obsidian/` 与 `docs/` 下各层级的 `.canvas` 白板仅在本地保留，由 `.gitignore` 和 `mkdocs.yml` 的 `exclude_docs` 分别排除提交及网站构建。不要删除本地管理文件或移除这些排除规则；普通 Markdown 文章与配图仍正常发布。
+
 - 根目录 `source/` 是用户手动管理的原始素材区，必须由 `.gitignore` 忽略，不提交、移动或删除其中原稿。转写后的文章放进 `docs`，配图独立提取到 `docs/imgs/journey/` 对应文章的子文件夹，不让文章依赖 `source/`。
 
 - 文件夹、导航或模板改动必须与相关配置、辅助文件一起提交，不能只提交 `docs`。使用 `scripts/upload.ps1` 中明确列出的网站文件范围，避免本地检查使用了尚未上传的配置而线上构建失败。

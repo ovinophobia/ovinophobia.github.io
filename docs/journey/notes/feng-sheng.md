@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "0个人走出了裘庄，《风声》"
+  - "风声"
 comments: true
 category: screen
 ---

@@ -3,6 +3,11 @@ site_url: https://ovinophobia.github.io/
 site_description: 我的个人网站，记录课程、学习与生活。
 copyright: Copyright © 2026 ovinophobia
 
+# Obsidian management files are not website assets.
+exclude_docs: |
+  /.obsidian/
+  *.canvas
+
 theme:
   name: material
   language: zh

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "收藏"
+  - "收藏首页"
 hide:
   - navigation
   - toc

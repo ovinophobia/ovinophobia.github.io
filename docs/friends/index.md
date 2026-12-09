@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "友链"
+  - "友链首页"
 hide:
   - navigation
   - toc

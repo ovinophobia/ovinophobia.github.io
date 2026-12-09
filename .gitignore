@@ -3,3 +3,7 @@ site/
 __pycache__/
 *.log
 /source/
+
+# Obsidian settings and canvases stay local.
+/docs/.obsidian/
+/docs/**/*.canvas

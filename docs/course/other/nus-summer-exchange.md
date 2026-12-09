@@ -1,3 +1,8 @@
+---
+aliases:
+  - "生仪学院暑期NUS交流"
+---
+
 # 生仪学院暑期NUS交流
 
 [原帖](https://www.cc98.org/topic/6662909){ target="_blank" rel="noopener noreferrer" }

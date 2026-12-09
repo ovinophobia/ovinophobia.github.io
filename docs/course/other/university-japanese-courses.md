@@ -1,3 +1,8 @@
+---
+aliases:
+  - "关于学校的日语通识课程"
+---
+
 # 关于学校的日语通识课程
 
 [原帖](https://www.cc98.org/topic/6405390){ target="_blank" rel="noopener noreferrer" }

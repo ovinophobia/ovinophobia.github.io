@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "课程"
+  - "课程首页"
+  - "课程经验&资料"
 hide:
   - navigation
   - toc

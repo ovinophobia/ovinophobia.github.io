@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "关于这个板块"
+  - "搬运板块说明"
 comments: true
 ---
 

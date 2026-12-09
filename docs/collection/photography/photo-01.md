@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "成都"
 comment_path: /art/photography/photo-01/
 ---
 

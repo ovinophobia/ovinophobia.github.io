@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "关于"
+  - "关于首页"
 hide:
   - navigation
 ---

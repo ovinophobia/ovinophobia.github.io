@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "時の流れに身をまかせ"
 comment_path: /art/lyrics/toki-no-nagare-ni-mi-wo-makase/
 title: 時の流れに身をまかせ
 hide:

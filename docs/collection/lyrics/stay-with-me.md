@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "Stay With Me"
 comment_path: /art/lyrics/stay-with-me/
 title: Stay With Me
 hide:

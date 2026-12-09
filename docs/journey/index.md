@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "一路走来"
+  - "一路走来首页"
 hide:
   - navigation
   - toc

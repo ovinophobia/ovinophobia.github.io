@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "留言板"
+  - "留言板首页"
 comments: true
 hide:
   - navigation

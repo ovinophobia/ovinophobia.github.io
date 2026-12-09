@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "God Knows"
 comment_path: /art/lyrics/god-knows/
 title: God Knows
 hide:

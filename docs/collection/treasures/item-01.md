@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "Asuka&Rei"
 comments: true
 ---
 

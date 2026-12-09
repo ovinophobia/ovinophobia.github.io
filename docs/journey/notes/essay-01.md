@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "随笔（待命名）"
 comments: true
 category: essays
 ---

@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "Decade"
 comments: true
 ---
 

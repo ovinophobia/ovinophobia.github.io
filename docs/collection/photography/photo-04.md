@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "京都（二）"
 comment_path: /art/photography/photo-04/
 ---
 

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "《不眠日》，少见的科幻悬疑"
+  - "不眠日"
 comments: true
 category: screen
 ---

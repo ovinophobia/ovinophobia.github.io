@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "The Call Of Home"
+  - "The Call Of Home｜一篇大英作文"
 comments: true
 ---
 

@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "Y&M"
+  - "Y&M首页"
+  - "Y&M列表"
 hide:
   - toc
 ---

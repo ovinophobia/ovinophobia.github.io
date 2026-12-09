@@ -1,4 +1,8 @@
 ---
+aliases:
+  - "主页"
+  - "网站首页"
+  - "srx首页"
 title: 主页
 hide:
   - navigation

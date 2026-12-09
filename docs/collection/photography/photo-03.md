@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "北海道"
 comment_path: /art/photography/photo-03/
 ---
 

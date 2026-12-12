@@ -30,9 +30,9 @@ hide:
 
 <div class="section-card-grid" markdown="1">
 
-- [随笔（待命名）](essay-01.md){ data-writing-category="essays" }
+- [优绩](essay-01.md){ data-writing-category="essays" }
 
-    待填写。
+    一次列罪状想到的。
 
 </div>
 
